@@ -1,0 +1,7 @@
+{
+  "best_model": "RandomForestRegressor",
+  "mae": 1208921.2219775575,
+  "rmse": 3346909.871996442,
+  "r2": 0.9205783931297604,
+  "sklearn_version": "1.9.0"
+}
