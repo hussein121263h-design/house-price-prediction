@@ -26,3 +26,6 @@ notebooks/house_price.pkl
 # OS / editor
 .DS_Store
 
+# Claude Code local state
+.claude/
+
