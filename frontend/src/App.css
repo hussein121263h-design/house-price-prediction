@@ -1,0 +1,250 @@
+.page {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 56px 20px;
+}
+
+.card {
+  width: 100%;
+  max-width: 560px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  padding: 40px 36px 36px;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+.card-icon {
+  font-size: 34px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 16px;
+  background: var(--accent-bg);
+  margin-bottom: 16px;
+}
+
+.page h1 {
+  font-size: 32px;
+  margin: 0 0 6px;
+  letter-spacing: -0.6px;
+}
+
+.subtitle {
+  color: var(--text);
+  margin-bottom: 32px;
+  font-size: 15px;
+}
+
+.prediction-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.section-title {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--accent);
+  margin: 0 0 -8px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.field-row {
+  display: flex;
+  gap: 14px;
+}
+
+.field-row .field {
+  min-width: 0;
+}
+
+label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+input,
+select {
+  font: inherit;
+  font-size: 15px;
+  padding: 11px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text-h);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+select {
+  cursor: pointer;
+}
+
+input::placeholder {
+  color: var(--text);
+  opacity: 0.6;
+}
+
+input:hover,
+select:hover {
+  border-color: var(--accent-border);
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-bg);
+}
+
+input:focus-visible,
+select:focus-visible {
+  outline: none;
+}
+
+.error {
+  color: #d92d20;
+  font-size: 13px;
+  margin: 0;
+}
+
+.api-error {
+  border: 1px solid #d92d20;
+  background: rgba(217, 45, 32, 0.08);
+  padding: 12px 14px;
+  border-radius: 10px;
+}
+
+hr.divider {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 4px 0;
+}
+
+button[type="submit"] {
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 13px 20px;
+  border-radius: 10px;
+  border: none;
+  background: var(--accent);
+  color: white;
+  cursor: pointer;
+  margin-top: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: opacity 0.15s ease, transform 0.05s ease;
+}
+
+button[type="submit"]:hover:not(:disabled) {
+  opacity: 0.92;
+}
+
+button[type="submit"]:active:not(:disabled) {
+  transform: scale(0.99);
+}
+
+button[type="submit"]:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.spinner {
+  width: 15px;
+  height: 15px;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.result-card {
+  text-align: center;
+}
+
+.result-icon {
+  font-size: 34px;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--accent-bg);
+  margin: 0 auto 18px;
+}
+
+.result-label {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.predicted-price {
+  font-size: 44px;
+  font-weight: 700;
+  color: var(--accent);
+  margin: 0 0 12px;
+  letter-spacing: -1px;
+}
+
+.result-card .subtitle {
+  margin-bottom: 0;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 28px;
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 28px 22px 26px;
+  }
+
+  .field-row {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
